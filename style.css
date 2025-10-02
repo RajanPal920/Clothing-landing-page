@@ -1,0 +1,264 @@
+@font-face {
+  font-family: gilroy;
+  src: url(Gilroy-FREE/Gilroy-Light.otf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: gilroy;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+#main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #adc5cb, #f6e0cc);
+}
+#image > img {
+  margin-top: 4%;
+  width: 550px;
+  height: 600px;
+  object-fit: cover;
+}
+
+.navleft {
+  position: absolute;
+  top: 3%;
+  left: 4%;
+  font-size: 35px;
+  font-weight: 900;
+}
+#nav span {
+  color: white;
+}
+
+.center1 {
+  position: absolute;
+  left: 40%;
+  top: 4%;
+  gap: 10px;
+  font-weight: 900;
+  font-size: 20px;
+}
+.center2 {
+  position: absolute;
+  left: 48%;
+  top: 4%;
+  font-weight: 900;
+  font-size: 20px;
+}
+.center3 {
+  position: absolute;
+  left: 53%;
+  top: 4%;
+
+  font-weight: 900;
+  font-size: 20px;
+}
+.center4 {
+  position: absolute;
+  left: 60%;
+  top: 4%;
+
+  font-weight: 900;
+  font-size: 20px;
+}
+
+.navright {
+  position: absolute;
+  right: 4%;
+  top: 2.5%;
+  gap: 10px;
+  font-weight: 900;
+  font-size: 25px;
+  padding: 12px 30px;
+  border-radius: 25px;
+  border: 2px solid black;
+}
+.navright img {
+  width: 20px;
+  position: absolute;
+  top: 33%;
+}
+
+#content {
+  position: absolute;
+  top: 30%;
+  left: 5%;
+}
+img {
+  width: 35px;
+}
+h1 {
+  color: white;
+  font-size: 80px;
+}
+h1 #op {
+  opacity: 0.8;
+}
+
+#contentright {
+  width: 250px;
+  height: 350px;
+  position: absolute;
+  top: 40%;
+  right: 4%;
+  border-radius: 20px;
+  background-color: #f7d6bf4b;
+}
+
+#contentright #img {
+  width: 150px;
+  position: absolute;
+  left: 20%;
+  top: -10%;
+}
+#contentright #p1 {
+  position: absolute;
+  top: 60%;
+  left: 40%;
+  font-weight: 700;
+  font-size: 30px;
+}
+
+#contentright #p2 {
+  position: absolute;
+  top: 72%;
+  left: 26%;
+  font-weight: 600;
+  font-size: 20px;
+}
+#contentright #p3 {
+  position: absolute;
+  top: 80%;
+  left: 15%;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+#mainleft #left {
+  position: absolute;
+  top: 25%;
+  left: 30%;
+  width: 40px;
+  height: 40px;
+}
+#mainleft p {
+  position: absolute;
+  top: 25%;
+  left: 33%;
+  font-weight: 600;
+}
+
+#mainleft #right {
+  position: absolute;
+  top: 25%;
+  left: 45%;
+  width: 40px;
+  height: 40px;
+}
+
+#mainright #left {
+  position: absolute;
+  top: 40%;
+  left: 55%;
+  width: 40px;
+  height: 40px;
+}
+
+#mainright p {
+  position: absolute;
+  top: 40%;
+  left: 58%;
+  font-weight: 600;
+}
+
+#mainright #right {
+  position: absolute;
+  top: 40%;
+  left: 69%;
+  width: 40px;
+  height: 40px;
+}
+
+footer {
+  position: absolute;
+  bottom: 0%;
+  height: 80px;
+  width: 100%;
+  background-color: #1d2a2e;
+}
+
+#footerleft img {
+  position: absolute;
+  top: 30%;
+  left: 4%;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+#footerleft #img1 {
+  position: absolute;
+  top: 30%;
+  left: 6.5%;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+#footerleft #img2 {
+  position: absolute;
+  top: 30%;
+  left: 9%;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+#footerleft #img3 {
+  position: absolute;
+  top: 30%;
+  left: 12%;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+#footerleft #img4 {
+  position: absolute;
+  top: 30%;
+  left: 15%;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+#footerleft p {
+  position: absolute;
+  top: 20%;
+  left: 19%;
+  width: 40px;
+  height: 40px;
+  border-radius: 5px;
+  color: white;
+  font-size: 50px;
+}
+
+#footerRight {
+  position: absolute;
+  right: 4%;
+  top: 20%;
+  background-color: white;
+  padding: 18px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+}
